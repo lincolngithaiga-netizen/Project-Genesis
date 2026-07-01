@@ -1,0 +1,14 @@
+[2026-06-10T12:09:41.043476] ATTACK: Sensor 10 injected fake data: -5.0°C, 95.0%
+[2026-06-10T12:09:41.045219] ALERT: False data injection from Sensor 10 - Blockchain hash mismatch!
+[2026-06-10T12:09:42.175190] ATTACK: Sensor 10 injected fake data: 98.5°C, 99.0%
+[2026-06-10T12:09:42.176657] ALERT: False data injection from Sensor 10 - Blockchain hash mismatch!
+[2026-06-10T12:09:43.302798] ATTACK: Sensor 10 injected fake data: 100.0°C, 5.0%
+[2026-06-10T12:09:43.307921] ALERT: False data injection from Sensor 10 - Blockchain hash mismatch!
+[2026-06-10T12:09:44.465120] ATTACK: Sensor 10 injected fake data: 99.0°C, 99.0%
+[2026-06-10T12:09:44.467695] ALERT: False data injection from Sensor 10 - Blockchain hash mismatch!
+[2026-06-10T12:09:45.629600] ATTACK: Sensor 10 injected fake data: 98.5°C, 1.0%
+[2026-06-10T12:09:45.632077] ALERT: False data injection from Sensor 10 - Blockchain hash mismatch!
+[2026-06-10T12:09:46.761989] ATTACK: Sensor 10 injected fake data: -5.0°C, 5.0%
+[2026-06-10T12:09:46.763608] ALERT: False data injection from Sensor 10 - Blockchain hash mismatch!
+[2026-06-10T12:09:47.891556] ATTACK: Sensor 10 injected fake data: 100.0°C, 1.0%
+[2026-06-10T12:09:47.894084] ALERT: False data injection from Sensor 10 - Blockchain hash mismatch!

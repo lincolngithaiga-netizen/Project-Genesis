@@ -1,0 +1,15 @@
+import pandas as pd
+import xgboost as xgb
+from sklearn.model_selection import train_test_split
+
+# Load with pandas (consistent with your crash course)
+df = pd.read_csv('data.csv')
+X = df.drop('target', axis=1)
+y = df['target']
+
+# Split
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2)
+
+# Use in pipeline (from your crash course)
+model = xgb.XGBClassifier(n_estimators=300, learning_rate=0.05)
+model.fit(X_train, y_train)  # Works fine with pandas DataFrame
